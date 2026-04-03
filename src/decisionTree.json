@@ -1,0 +1,85 @@
+{
+  "start": {
+    "question": "Is the person conscious?",
+    "yes": "breathing_check_conscious",
+    "no": "breathing_check_unconscious"
+  },
+  "breathing_check_conscious": {
+    "question": "Are they choking? (Hands on throat, unable to speak/cough)",
+    "yes": "action_choking",
+    "no": "bleeding_check"
+  },
+  "breathing_check_unconscious": {
+    "question": "Are they breathing normally?",
+    "yes": "action_recovery_position",
+    "no": "action_cpr"
+  },
+  "bleeding_check": {
+    "question": "Is there severe bleeding?",
+    "yes": "action_bleeding",
+    "no": "seizure_check"
+  },
+  "seizure_check": {
+    "question": "Are they having a seizure? (Convulsions, shaking)",
+    "yes": "action_seizure",
+    "no": "action_general_help"
+  },
+  "action_cpr": {
+    "type": "action",
+    "title": "START CPR IMMEDIATELY",
+    "instruction": "Push hard and fast in the center of the chest. 2 inches deep, 100-120 beats per minute.",
+    "audio": "Push hard and fast in the center of the chest. Keep the rhythm.",
+    "metronome": true,
+    "color": "bg-red-600",
+    "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+    "youtubeLink": "https://www.youtube.com/watch?v=-NodXcbGWCM"
+  },
+  "action_choking": {
+    "type": "action",
+    "title": "HEIMLICH MANEUVER",
+    "instruction": "Stand behind them. Give 5 back blows, then 5 abdominal thrusts (pull inward and upward).",
+    "audio": "Give 5 firm back blows between the shoulder blades. Then 5 abdominal thrusts.",
+    "metronome": false,
+    "color": "bg-orange-600",
+    "video": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+    "youtubeLink": "https://www.youtube.com/watch?v=7CgtIgSyAiU"
+  },
+  "action_bleeding": {
+    "type": "action",
+    "title": "STOP BLEEDING",
+    "instruction": "Apply firm, direct pressure to the wound with a clean cloth. Do not remove the cloth.",
+    "audio": "Apply firm, direct pressure to the wound. Keep pressing hard.",
+    "metronome": false,
+    "color": "bg-red-600",
+    "video": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+    "youtubeLink": "https://www.youtube.com/watch?v=NxO5LvgqZe0"
+  },
+  "action_seizure": {
+    "type": "action",
+    "title": "SEIZURE SAFETY",
+    "instruction": "Clear the area of hard objects. Cushion their head. Do NOT hold them down or put anything in their mouth.",
+    "audio": "Clear the area. Cushion their head. Do not hold them down.",
+    "metronome": false,
+    "color": "bg-blue-600",
+    "video": "https://media.w3.org/2010/05/bunny/movie.mp4",
+    "youtubeLink": "https://www.youtube.com/watch?v=0wXkEaA8h3M"
+  },
+  "action_recovery_position": {
+    "type": "action",
+    "title": "RECOVERY POSITION",
+    "instruction": "Roll them onto their side. Tilt head back to keep airway open. Stay with them.",
+    "audio": "Roll them onto their side. Tilt their head back to keep the airway open.",
+    "metronome": false,
+    "color": "bg-green-600",
+    "video": "https://media.w3.org/2010/05/video/movie_300.mp4",
+    "youtubeLink": "https://www.youtube.com/watch?v=GmqXqwSV3bo"
+  },
+  "action_general_help": {
+    "type": "action",
+    "title": "STAY CALM & WAIT",
+    "instruction": "Keep them comfortable. Do not move them unless in immediate danger. Wait for emergency services.",
+    "audio": "Stay calm. Keep them comfortable and wait for emergency services.",
+    "metronome": false,
+    "color": "bg-gray-800"
+  }
+}

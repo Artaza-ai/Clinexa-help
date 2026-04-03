@@ -1,0 +1,5 @@
+{
+  "name": "Clinexa Help!",
+  "description": "AI-powered emergency assistance mobile app.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
